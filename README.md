@@ -3,6 +3,8 @@
 **A tabletop RPG session and combat manager with a skeuomorphic interface —
 parchment, leather, and gold.**
 
+![Grimório combat view — interface recreation in the prototype theme](images/combat-view-recreation.png)
+
 Grimório is a web app for in-person D&D tables. The game master creates tables
 and invites players; each player builds a character with auto-filled inventory
 and spells (type "longsword" and the data arrives ready, icon included); and on
